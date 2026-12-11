@@ -18,3 +18,5 @@ df.columns = [
 ]
 
 df.head()
+
+# not yet finished with this script 
